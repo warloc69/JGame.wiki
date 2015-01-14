@@ -9,3 +9,5 @@
 
 ## Client side (Unity)
 1. Download [Unity](https://unity3d.com/ru/unity/download)
+2. Setup via next/next/next/*
+3. 
