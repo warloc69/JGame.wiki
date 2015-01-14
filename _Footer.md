@@ -1,1 +1,0 @@
-http://www.libray.narod.ru/rapid/c_glazami_hakera.html
