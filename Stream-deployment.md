@@ -8,5 +8,5 @@
 ## Client side (Unity)
 1. Download [Unity](https://unity3d.com/ru/unity/download);
 2. Setup via next > next > finish;
-3. Start Unity > registered & login;
+3. Start Unity > register & login;
 4. Navigate into `project_root > Client > Assets` and open `Client2.unity`.
