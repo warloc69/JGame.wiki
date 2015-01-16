@@ -1,3 +1,4 @@
+`
 ***
 |CommandId|UserId |Data   |
 ***
@@ -13,5 +14,5 @@ CommandId :
 7. RegistrationResponse | Data => [true/false (1 bytes)]
 8. ConnectionResponse   | Data => [true/false (1 bytes)]
 
-
+`
 
