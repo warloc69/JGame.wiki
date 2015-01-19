@@ -4,8 +4,8 @@
 3. File > Import Project > specify path to `.../Server/build.gradle` > **OK** > **OK**;
 
    Дальше проект можете собирать батником (`Server/build.bat`), ну или в Idea настроить раннер для **gradle **и указать цели `clean check build`.
-- Результаты тестов находятся в `./build/reports/index.html`
-- PMD отчет находится в `./build/pmd/main.html` 
+- Результаты тестов находятся в `./build/reports/tests/index.html`
+- PMD отчет находится в `./build/reports/pmd/main.html` 
    
 ## Client side (Unity)
 1. Download [Unity](https://unity3d.com/ru/unity/download);
