@@ -3,7 +3,7 @@
 2. Check out/update for stream;
 3. File > Import Project > specify path to `.../Server/build.gradle` > **OK** > **OK**;
 
-   Дальше проект можете собирать батником (`Server/build.bat`), ну или в Idea настроить раннер для **gradle **и указать цели `clean check build`.
+   Дальше проект можете собирать батником (`Server/build.bat`), ну или в Idea настроить раннер для **gradle** и указать цели `clean check build`.
 - Результаты тестов находятся в `./build/reports/tests/index.html`
 - PMD отчет находится в `./build/reports/pmd/main.html` 
    
