@@ -14,8 +14,8 @@ S_ - server packets
 
 Packet data list:
 |ID| PACKET NAME            | SIZE | DATA(bytes)                                             |
-|1 | C_PKT_REGISTER_USER    | 30   | name(20),pass(10 crypted???)                            |
-|2 | C_PKT_AUTHORIZE_USER   | 30   | name(20),pass(10 crypted???)                            |
+|1 | C_PKT_REGISTER_USER    | 40   | name(20),pass(20 crypted???)                            |
+|2 | C_PKT_AUTHORIZE_USER   | 40   | name(20),pass(20 crypted???)                            |
 |3 | CE_PKT_GO_MOVE         | 32   | objID[i(4)],pos[f Vec3(3x4)],rot[f Vec4(4x4)]           |
 |4 | CE_PKT_GO_FIRE         | 18   | objID[i(4)],armsID(2),dir[f Vec3(3x4)]                  |
 |5 | C_PKT_GO_PARAM_UPDATE  |  8+  | objID[i(4)],armsID(2),paramID(2),value(n)               |
