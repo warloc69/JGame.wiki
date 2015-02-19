@@ -17,7 +17,7 @@ Packet data list:
 |1 | C_PKT_REGISTER_USER    | 30   | name(20),pass(10 crypted???)                            |
 |2 | C_PKT_AUTHORIZE_USER   | 30   | name(20),pass(10 crypted???)                            |
 |3 | CE_PKT_GO_MOVE         | 32   | objID[i(4)],pos[f Vec3(3x4)],rot[f Vec4(4x4)]           |
-|4 | C_PKT_GO_FIRE          | 18   | objID[i(4)],armsID(2),dir[f Vec3(3x4)]                  |
+|4 | CE_PKT_GO_FIRE         | 18   | objID[i(4)],armsID(2),dir[f Vec3(3x4)]                  |
 |5 | C_PKT_GO_PARAM_UPDATE  |  8+  | objID[i(4)],armsID(2),paramID(2),value(n)               |
 |6 | C_PKT_PLAYER_ACTION    | 10   | objID[i(4)],actionID(2),targetID[i(4)]                  |
 |7 | S_PKT_GEN_SESSION_KEY  | 20   | key(20)                                                 |
