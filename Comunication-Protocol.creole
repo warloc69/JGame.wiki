@@ -1,14 +1,23 @@
 
-|CommandId|UserId |Data   |
-|2 Bytes  |4 Bytes|n Bytes|
+|PACKET ID |CLIENT ID|DATA   |
+|2 Bytes   |4 Bytes  |n Bytes|
 
-CommandId : 
+C_ - client packets
 
-|1. Registration         | Data => UserName(20 Bytes), Password (10 Bytes)                             |
-|2. Connection           | Data => UserName(20 Bytes), Password (10 Bytes)                             |
-|3. MoveRotate           | Data => [float(4 bytes), float(4 bytes), float(4 bytes), float(4 bytes), float(4 bytes), float(4 bytes)]                    |
-|4. Fire                 | Data => [ArmsId(2 bytes), float(4 bytes), float(4 bytes), float(4 bytes)]   |
-|5. ChangeConfiguration  | Data => [ParamsId(2 bytes) , data (n bytes)]                                |
-|6. Action               | Data => [ActionId(2 bytes), ObjectId(2 bytes)]                              |
-|7. RegistrationResponse | Data => [true/false (1 bytes)]                                              |
-|8. ConnectionResponse   | Data => [true/false (1 bytes)]                                              |
+E_ - engine packets
+
+S_ - server packets
+
+Packet data list:
+|ID| PACKET NAME            | SIZE | DATA(bytes)                                             |
+|1 | C_PKT_REGISTER_USER    | 30   | name(20),pass(10 crypted???)                            |
+|2 | C_PKT_AUTHORIZE_USER   | 30   | name(20),pass(10 crypted???)                            |
+|3 | CE_PKT_GO_MOVE         | 32   | objID[i(4)],pos[f Vec3(3x4)],rot[f Vec4(4x4)]           |
+|4 | C_PKT_GO_FIRE          | 18   | objID[i(4)],armsID(2),dir[f Vec3(3x4)]                  |
+|5 | C_PKT_GO_PARAM_UPDATE  |  8+  | objID[i(4)],armsID(2),paramID(2),value(n)               |
+|6 | C_PKT_PLAYER_ACTION    | 10   | objID[i(4)],actionID(2),targetID[i(4)]                  |
+|7 | S_PKT_GEN_SESSION_KEY  | 20   | key(20)                                                 |
+|8 | S_PKT_DISCONNECT       | 30   | flag(1)                                                 |
+|9 |
+|10| CE_PKT_GO_SPAWN        | 34   | objID[i(4)],typeID(2),pos[f Vec3(3x4)],rot[f Vec4(4x4)] |
+|11| CE_PKT_GO_DESTROY      |  5   | objID[i(4)],flag(1)                                     |
