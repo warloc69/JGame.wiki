@@ -1,4 +1,8 @@
+Client <=> Server packets
+|PACKET ID |SESSION KEY|DATA   |
+|2 Bytes   |20 Bytes   |n Bytes|
 
+Server <=> Engine packets
 |PACKET ID |CLIENT ID|DATA   |
 |2 Bytes   |4 Bytes  |n Bytes|
 
