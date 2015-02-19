@@ -12,3 +12,14 @@
 2. Setup via next > next > finish;
 3. Start Unity > register & login;
 4. Navigate into `project_root > Client > Assets` and open `Client2.unity`.
+
+## Engine side (C++)
+1. Download [Visual Studio](http://tltorrent.ru/viewtopic.php?t=245850) and install;
+2. Download [Boost](http://sourceforge.net/projects/boost/files/boost/1.57.0/boost_1_57_0.zip/download) and unpack;
+3. Setup global variables %BOOST_HOME%, %JAVA_HOME%, %JAVA_HOME_X64%;
+4. Build boost libs:
+   - run command line for vc11 compiler (for example "C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\Tools\VsDevCmd.bat")
+   - cd %BOOST_HOME%
+   - bootstrap
+   - .\b2
+5. Run `project_root > Engine > Engine > Engine.sln`
