@@ -23,5 +23,5 @@ Packet data list:
 |7 | S_PKT_GEN_SESSION_KEY  | 20   | key(20)                                                 |
 |8 | S_PKT_DISCONNECT       |  1   | flag(1)                                                 |
 |9 |
-|10| CE_PKT_GO_SPAWN        | 34   | objID[i(4)],typeID(2),pos[f Vec3(3x4)],rot[f Vec4(4x4)] |
+|10| E_PKT_GO_SPAWN         | 34   | objID[i(4)],resID(2),pos[f Vec3(3x4)],rot[f Vec4(4x4)]  |
 |11| CE_PKT_GO_DESTROY      |  5   | objID[i(4)],flag(1)                                     |
