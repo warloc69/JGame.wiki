@@ -17,7 +17,7 @@ Packet data list:
 |5 | C_PKT_GO_PARAM_UPDATE  |  8+  | objID[i(4)],armsID(2),paramID(2),value(n)               |
 |6 | C_PKT_PLAYER_ACTION    | 10   | objID[i(4)],actionID(2),targetID[i(4)]                  |
 |7 | S_PKT_GEN_SESSION_KEY  | 20   | key(20)                                                 |
-|8 | S_PKT_DISCONNECT       | 30   | flag(1)                                                 |
+|8 | S_PKT_DISCONNECT       |  1   | flag(1)                                                 |
 |9 |
 |10| CE_PKT_GO_SPAWN        | 34   | objID[i(4)],typeID(2),pos[f Vec3(3x4)],rot[f Vec4(4x4)] |
 |11| CE_PKT_GO_DESTROY      |  5   | objID[i(4)],flag(1)                                     |
