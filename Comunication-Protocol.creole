@@ -6,22 +6,27 @@ Server <=> Engine packets
 |PACKET ID |CLIENT ID|DATA   |
 |2 Bytes   |4 Bytes  |n Bytes|
 
-C_ - client packets
+C_ - client packets (0x00FF)
 
-E_ - engine packets
+E_ - engine packets (0x10FF)
 
-S_ - server packets
+S_ - server packets (0x20FF)
 
 Packet data list:
-|ID| PACKET NAME            | SIZE | DATA(bytes)                                             |
-|1 | C_PKT_AUTH_REQUEST     | 41   | name(20),pass(32),authReq(1)                            |
-|2 | S_PKT_AUTH_RESPONSE    | 33   | authRes(1),key(32)                                      |
-|3 | CE_PKT_GO_MOVE         | 32   | objID[i(4)],pos[f Vec3(3x4)],rot[f Vec4(4x4)]           |
-|4 | CE_PKT_GO_FIRE         | 18   | objID[i(4)],armsID(2),dir[f Vec3(3x4)]                  |
-|5 | C_PKT_GO_PARAM_UPDATE  |  8+  | objID[i(4)],armsID(2),paramID(2),value(n)               |
-|6 | C_PKT_PLAYER_ACTION    | 10   | objID[i(4)],actionID(2),targetID[i(4)]                  |
-|7 | C_PKT_DISCONNECT       | 32   | key(32)                                                 |
-|8 |                       
-|9 |
-|10| E_PKT_GO_SPAWN         | 34   | objID[i(4)],resID(2),pos[f Vec3(3x4)],rot[f Vec4(4x4)]  |
-|11| CE_PKT_GO_DESTROY      |  5   | objID[i(4)],flag(1)                                     |
+|ID(hex)| PACKET NAME            | SIZE | DATA(bytes)                                             |
+|0x0001 | C_PKT_AUTH_REQUEST     | 53   | name(20),pass(32),authReq(1)                            |
+|0x0002 | C_PKT_DISCONNECT       | 32   | key(32)                                                 |
+|0x0003 | C_PKT_PLAYER_ACTION    | 38   | key(32),actionID(2),targetID[i(4)]                      |
+|0x0005 | C_PKT_GO_SPAWN         | 62   | key(32),resID(2),pos[f Vec3(3x4)],rot[f Vec4(4x4)]      |
+|0x0006 | C_PKT_GO_DESTROY       | 33   | key(32),flag(1)                                         |
+|0x0004 | C_PKT_GO_MOVE          | 60   | key(32),pos[f Vec3(3x4)],rot[f Vec4(4x4)]               |
+|0x0007 | C_PKT_GO_FIRE          | 46   | key(32),armsID(2),dir[f Vec3(3x4)]                      |
+|0x0008 | C_PKT_GO_PARAM_UPDATE  | 36+  | key(32),armsID(2),paramID(2),value(n)                   |
+
+|0x1000 | S_PKT_AUTH_RESPONSE    | 33   | authRes(1),key(32)                                      |
+
+|0x2001 | E_PKT_GO_SPAWN         | 34   | objID[i(4)],resID(2),pos[f Vec3(3x4)],rot[f Vec4(4x4)]  |
+|0x2002 | E_PKT_GO_DESTROY       |  5   | objID[i(4)],flag(1)                                     |
+|0x2003 | E_PKT_GO_MOVE          | 32   | objID[i(4)],pos[f Vec3(3x4)],rot[f Vec4(4x4)]           |
+|0x2004 | E_PKT_GO_FIRE          | 18   | objID[i(4)],armsID(2),dir[f Vec3(3x4)]                  |
+|0x2005 | E_PKT_GO_PARAM_UPDATE  |  8+  | objID[i(4)],armsID(2),paramID(2),value(n)               |
