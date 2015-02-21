@@ -22,7 +22,7 @@ Packet data list:
 |0x1006 | C_PKT_GO_MOVE          | 28   | pos[f3(3x4)],rot[f4(4x4)]                                   |
 |0x1007 | C_PKT_GO_FIRE          | 14   | armsID(2),dir[f3(3x4)]                                      |
 |0x1008 | C_PKT_GO_PARAM_UPDATE  |  8+  | armsID(2),paramID(2),value(n)                               |
-|
+|       |
 |0x2004 | E_PKT_GO_SPAWN         | 46   | objID[i(4)],resID(2),pos[f3(3x4)],rot[f4(4x4)],vel[f3(3x4)] |
 |0x2005 | E_PKT_GO_DESTROY       |  5   | objID[i(4)],flag(1)                                         |
 |0x2006 | E_PKT_GO_MOVE          | 32   | objID[i(4)],pos[f3(3x4)],rot[f4(4x4)]                       |
