@@ -1,6 +1,6 @@
 Client <=> Server packets
-|PACKET ID |SESSION KEY|DATA   |
-|2 Bytes   |32 Bytes   |n Bytes|
+|PACKET ID |SESSION KEY (MD5)|DATA   |
+|2 Bytes   |32 Bytes         |n Bytes|
 
 Server <=> Engine packets
 |PACKET ID |CLIENT ID|DATA   |
