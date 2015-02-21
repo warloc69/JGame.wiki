@@ -28,5 +28,5 @@ Packet data list:
 |0x2006 | E_PKT_GO_MOVE          | 32   | objID[i(4)],pos[f3(3x4)],rot[f4(4x4)]                       |
 |0x2007 | E_PKT_GO_FIRE          |      |                                                             |
 |0x2008 | E_PKT_GO_PARAM_UPDATE  | 12+  | objID[i(4)],armsID(2),paramID(2),value(n)                   |
-|
+|       |
 |0x4000 | S_PKT_AUTH_RESPONSE    | 33   | authRes(1),key(32)                                          |
