@@ -18,13 +18,17 @@
 2. Download [Boost](http://sourceforge.net/projects/boost/files/boost/1.57.0/boost_1_57_0.zip/download) and unpack;
 3. Setup global variables %BOOST_HOME%, %JAVA_HOME%, %JAVA_HOME_X64%;
 4. Build boost libs:
-   - run command line for vc11 compiler (for example "C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\Tools\VsDevCmd.bat")
+   - run command line for vc11 compiler (%VS110COMNTOOLS%\VsDevCmd.bat")
    - cd %BOOST_HOME%
    - bootstrap
-   - .\b2
+   - .\b2 link=static --build-type=complete
 5. Run `project_root > Engine > Engine > Engine.sln`
 
 ## Mongo DB (NOSQL database)
 1. Download [Mongo DB](https://www.mongodb.org/downloads). Unzip and set global variable %MONGODB_HOME%
 2. Download sources for C++ [driver](https://github.com/mongodb/mongo-cxx-driver/archive/legacy-0.0-26compat-2.6.7.zip) for Mongo DB. Unzip into %MONGODB_HOME%
-4. Compile driver //In progress
+3. Download [Python](https://www.python.org/ftp/python/2.7.9/python-2.7.9.msi). Install and config global PATH variable.
+4. Compile the C++ driver:
+   - run command line for vc11 compiler (%VS110COMNTOOLS%\VsDevCmd.bat")
+   - cd %MONGODB_HOME%\mongodb-cxx-driver
+   - scons --sharedclient --use-system-boost --cpppath=%BOOST_HOME% --libpath=%BOOST_HOME%\stage\lib
