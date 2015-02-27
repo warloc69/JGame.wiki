@@ -24,12 +24,3 @@
    - .\b2 link=static --build-type=complete
 5. Run `project_root > Engine > Engine > Engine.sln`
 
-## Mongo DB (NOSQL database)
-1. Download [Mongo DB](https://www.mongodb.org/downloads). Unzip and set global variable %MONGODB_HOME%
-2. Download [Python](https://www.python.org/ftp/python/2.7.9/python-2.7.9.msi). Install and config global PATH variable.
-3. Download [Scons](http://prdownloads.sourceforge.net/scons/scons-2.3.4-setup.exe) and install to Python. Config global PATH variable for scons.exe
-4. Download sources for C++ [driver](https://github.com/mongodb/mongo-cxx-driver/archive/legacy-0.0-26compat-2.6.7.zip) for Mongo DB. Unzip into %MONGODB_HOME%.
-4. Compile the C++ driver:
-   - run command line for vc11 compiler (%VS110COMNTOOLS%\VsDevCmd.bat")
-   - cd %MONGODB_HOME%\mongodb-cxx-driver
-   - scons --32 --sharedclient --use-system-boost --cpppath=%BOOST_HOME% --libpath=%BOOST_HOME%\stage\lib
