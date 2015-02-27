@@ -23,3 +23,8 @@
    - bootstrap
    - .\b2
 5. Run `project_root > Engine > Engine > Engine.sln`
+
+## Mongo DB (NOSQL database)
+1. Download [Mongo DB](https://www.mongodb.org/downloads). Unzip and set global variable %MONGODB_HOME%
+2. Download sources for C++ [driver](https://github.com/mongodb/mongo-cxx-driver/archive/legacy-0.0-26compat-2.6.7.zip) for Mongo DB. Unzip into %MONGODB_HOME%
+4. Compile driver //In progress
