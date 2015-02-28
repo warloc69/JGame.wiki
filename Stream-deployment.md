@@ -14,9 +14,9 @@
 4. Navigate into `project_root > Client > Assets` and open `Client2.unity`.
 
 ## Engine side (C++)
-1. Download [Visual Studio](http://tltorrent.ru/viewtopic.php?t=245850) and install;
+1. Download [Visual Studio](http://rutracker.org/forum/viewtopic.php?t=4156770) and install;
 2. Download [Boost](http://sourceforge.net/projects/boost/files/boost/1.57.0/boost_1_57_0.zip/download) and unpack;
-3. Setup global variables %BOOST_HOME%, %JAVA_HOME%, %JAVA_HOME_X64%;
+3. Setup global variables %BOOST_HOME%, %MYSQL_DRIVER% = full path to DatabaseDriver folder;
 4. Build boost libs:
    - run command line for vc11 compiler (%VS110COMNTOOLS%\VsDevCmd.bat")
    - cd %BOOST_HOME%
@@ -24,3 +24,10 @@
    - .\b2 link=static --build-type=complete
 5. Run `project_root > Engine > Engine > Engine.sln`
 
+## Database side (MySQL)
+1. [Download](http://downloads.mysql.com/archives/community/) and install
+2. Configuration:
+  - DB_CONNECTION "tcp://localhost:3306"
+  - DB_USER_NAME "spaceman"
+  - DB_PASSWORD "fyutkjxtr27"
+  - DB_SCHEMA "space"
